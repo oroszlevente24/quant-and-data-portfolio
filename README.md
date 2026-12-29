@@ -6,26 +6,26 @@ This repository showcases my empirical research and financial data workflows, fo
 
 *Targeting Budapest-based **Financial / Data Operations, Risk & Execution Support, and BI / Automation** roles.*
 
+---
 
+## Featured Projects
 
-Featured Projects
-
-1. [Multi-Asset Swing Strategy — Out-of-Sample Validation](./01-multi-asset-swing-tearsheet)
+### 1. [Multi-Asset Swing Strategy — Out-of-Sample Validation](./01-multi-asset-swing-tearsheet)
 * **Scope:** 4-symbol swing framework (**US100, US500, GER50, XAUUSD**) with strict separation between the 2022–2024 research phase and 2025–2026 blind out-of-sample checks.
 * **Key Metrics (2026 MT5 OOS Run):** +31.48% net return ($10k base), 1.69 Profit Factor, 6.68% max equity drawdown, 4.19 Recovery Factor (275 trades).
 * **Focus:** Risk-adjusted evaluation, single-trade tail-risk concentration, and swap/spread sensitivity (proprietary signal logic intentionally omitted).
 
-2. [M1 EUR/USD Market Microstructure & Prop-Firm Risk Econometrics](./02-m1-fx-econometrics-bme)
+### 2. [M1 EUR/USD Market Microstructure & Prop-Firm Risk Econometrics](./02-m1-fx-econometrics-bme)
 * **Scope:** BME BSc Research Project analyzing **99,880 M1 EUR/USD bars** and **5,527 MT5 trades** under FTMO-style fee and 5%/10% drawdown constraints.
 * **Methods:** Python & Excel data cleaning, intraday liquidity profiling, and White HC1-robust OLS regressions in gretl.
 * **Key Findings:** Midnight rollover spreads (avg. 3.28 pips) and fixed fees erode >75% of gross scalping edge; uncovered a +20% hidden commission rounding drag on 0.01-lot micro orders (0.60 vs. 0.50 pip).
 
+---
 
-
-Core Tech Stack
+## Core Tech Stack
 * **Languages & Tools:** Python (`pandas`, `numpy`), Microsoft Excel (advanced formulas, PivotTables), SQL (basics), gretl (econometrics), MetaTrader 5
 * **Focus Areas:** Data Cleaning & Validation • Financial Reconciliation • Risk & Execution Analytics • Process Automation
 
-Contact
+## Contact
 * **LinkedIn:** [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
 * **Email:** etnevel.zsoro@gmail.com
